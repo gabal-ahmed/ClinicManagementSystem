@@ -93,7 +93,7 @@ namespace ClinicManagementSystem.Forms
             btnSave.Click += BtnSave_Click;
             btnPanel.Controls.AddRange(new Control[] { btnCancel, btnSave });
 
-            Controls.AddRange(new Control[] { header, body, btnPanel });
+            Controls.AddRange(new Control[] { body, header, btnPanel });
         }
 
         private static void AddRow(TableLayoutPanel table, int row, string label, Control ctrl)
